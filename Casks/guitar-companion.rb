@@ -8,7 +8,7 @@ cask "guitar-companion" do
   homepage "https://github.com/tpapamichail/guitar-companion"
 
   depends_on arch: :arm64
-  depends_on macos: ">= :sequoia"
+  depends_on macos: :sequoia
   depends_on formula: "ffmpeg"
 
   app "Guitar Companion.app"
